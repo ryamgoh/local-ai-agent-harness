@@ -10,11 +10,11 @@
     ".": "./dist/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
-    "ai": "^7.0.0",
-    "@ai-sdk/openai-compatible": "^3.0.0",
-    "@ai-sdk/openai": "^4.0.0",
-    "@ai-sdk/anthropic": "^4.0.0",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "ai": "^7.1.4",
+    "@ai-sdk/openai-compatible": "^3.0.104",
+    "@ai-sdk/openai": "^4.0.133",
+    "@ai-sdk/anthropic": "^4.0.119",
     "zod": "^4.2.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.0",
@@ -27,7 +27,7 @@
     "semver": "^7.0.0",
     "picomatch": "^4.0.0",
     "execa": "^10.0.0",
-    "p-map": "^7.0.0",
+    "p-map": "^7.1.2",
     "rotating-file-stream": "^3.0.0",
     "pino": "^10.0.0"
   }
